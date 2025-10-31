@@ -1,0 +1,528 @@
+/* Style CSS untuk Custom Yuk */
+
+/* VARIABEL WARNA */
+:root {
+    --primary-color: #A3485E; /* Merah Tua/Dusty Red */
+    --secondary-color: #FDF9F9; /* Putih / Krem Muda */
+    --accent-color: #D36E70; /* Merah Muda - Aksen */
+    --cta-color: #55BC66; /* Hijau untuk Call-to-Action */
+    --text-color: #333;
+    --light-gray: #F0F2F5;
+    --dark-gray: #666;
+}
+
+/* RESET DASAR */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', 'Montserrat', sans-serif;
+    color: var(--text-color);
+    background-color: var(--secondary-color);
+    line-height: 1.6;
+    scroll-behavior: smooth;
+}
+
+/* 1. NAVBAR STYLE */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    background-color: #FFF;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    position: sticky; 
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 1.6em;
+    font-weight: 700;
+    color: var(--primary-color);
+    letter-spacing: -0.5px;
+}
+
+.navbar nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    margin-left: 30px;
+    font-weight: 500;
+    transition: color 0.3s ease-in-out;
+    padding: 5px 0;
+    position: relative;
+}
+
+.navbar nav a:hover {
+    color: var(--primary-color);
+}
+
+.navbar nav a.cta-button-nav {
+    background-color: var(--cta-color);
+    color: #fff !important;
+    padding: 10px 20px;
+    border-radius: 25px;
+    margin-left: 30px;
+    font-weight: 600;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease;
+    border: none;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.navbar nav a.cta-button-nav:hover {
+    background-color: #4CAF50; 
+    transform: translateY(-2px);
+}
+
+/* 2. HERO SECTION STYLE */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #D36E70 100%);
+    color: #fff;
+    padding: 100px 5% 60px; 
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    overflow: hidden; 
+}
+
+.hero-content {
+    max-width: 800px;
+    z-index: 10; 
+}
+
+.hero h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.hero p {
+    font-size: 1.15em;
+    margin-bottom: 40px;
+    opacity: 0.9;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.cta-button-lg {
+    display: inline-flex; 
+    align-items: center;
+    gap: 10px;
+    background-color: var(--cta-color);
+    color: #fff;
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 30px;
+    font-size: 1.25em;
+    font-weight: 600;
+    transition: background-color 0.3s ease-in-out, transform 0.2s ease;
+    border: none;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.cta-button-lg:hover {
+    background-color: #4CAF50;
+    transform: translateY(-3px);
+}
+
+.hero-illustration {
+    /* Style ini hanya sebagai pembungkus, karena kita pakai desain bersih */
+    display: none; 
+}
+
+/* 3. SERVICES SECTION STYLE (SOLUSI KAMI) */
+.services {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--light-gray); 
+}
+
+.services h2, .why-us h2, .how-it-works h2, .testimonials h2, .placeholder-section h1 {
+    font-size: 2.2em;
+    color: var(--primary-color);
+    margin-bottom: 50px;
+    position: relative;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.services h2::after, .why-us h2::after, .how-it-works h2::after, .testimonials h2::after {
+    content: '';
+    width: 80px;
+    height: 4px;
+    background-color: var(--cta-color);
+    position: absolute;
+    bottom: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center; 
+    gap: 40px;
+    flex-wrap: wrap; 
+}
+
+.service-card {
+    flex: 0 0 30%; 
+    max-width: 350px;
+    background-color: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out, box-shadow 0.3s ease-in-out;
+    text-align: center;
+    border-top: 5px solid var(--accent-color); 
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+}
+
+.service-card .icon {
+    font-size: 3.5em;
+    color: var(--cta-color); 
+    margin-bottom: 20px;
+    background-color: var(--cta-color)1A; 
+    padding: 15px;
+    border-radius: 50%;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-size: 1.6em;
+    font-weight: 600;
+}
+
+.service-card p {
+    font-size: 0.95em;
+    color: var(--dark-gray);
+    margin-bottom: 25px;
+}
+
+.btn-detail {
+    display: inline-block;
+    color: var(--primary-color);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 3px;
+    transition: color 0.3s, border-color 0.3s;
+}
+
+.btn-detail:hover {
+    color: var(--accent-color);
+    border-color: var(--accent-color);
+}
+
+/* 4. WHY US SECTION */
+.why-us {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: #fff;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); 
+    gap: 30px;
+    margin-top: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.benefit-item {
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+}
+
+.benefit-item:hover {
+    transform: translateY(-5px);
+}
+
+.benefit-item i {
+    font-size: 2.5em;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.benefit-item h3 {
+    font-size: 1.3em;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.benefit-item p {
+    font-size: 0.9em;
+    color: var(--dark-gray);
+}
+
+/* 5. HOW IT WORKS SECTION */
+.how-it-works {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--light-gray);
+}
+
+.steps-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 50px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.step-item {
+    flex: 0 0 18%; 
+    max-width: 220px;
+    text-align: center;
+    position: relative;
+}
+
+.step-item::after { 
+    content: '';
+    position: absolute;
+    top: 50px; 
+    right: -25px; 
+    width: 50px;
+    height: 2px;
+    background-color: var(--primary-color);
+    z-index: 1;
+}
+
+.step-item:last-child::after {
+    content: none; 
+}
+
+.step-icon {
+    background-color: var(--primary-color);
+    color: #fff;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5em;
+    margin: 0 auto 20px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    position: relative;
+    z-index: 2;
+}
+
+.step-item h3 {
+    font-size: 1.2em;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.step-item p {
+    font-size: 0.9em;
+    color: var(--dark-gray);
+}
+
+/* TESTIMONIALS SECTION */
+.testimonials {
+    padding: 80px 5%;
+    background-color: #fff;
+}
+
+.testimonial-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.testimonial-card {
+    flex: 0 0 30%;
+    max-width: 380px;
+    background-color: var(--secondary-color);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    font-style: italic;
+    color: var(--dark-gray);
+    position: relative;
+}
+
+.testimonial-card p {
+    font-size: 1.05em;
+    margin-bottom: 20px;
+}
+
+.testimonial-card h4 {
+    color: var(--primary-color);
+    font-weight: 600;
+    font-style: normal;
+}
+
+/* 6. FOOTER STYLE */
+footer {
+    background-color: var(--primary-color);
+    color: #fff;
+    padding: 50px 5% 20px;
+    font-size: 0.9em;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto 30px;
+}
+
+.footer-col {
+    flex: 1;
+    min-width: 200px;
+    margin-bottom: 20px;
+}
+
+.footer-col h3 {
+    font-size: 1.4em;
+    margin-bottom: 20px;
+    color: #fff;
+    font-weight: 600;
+}
+
+.footer-col p {
+    margin-bottom: 10px;
+    line-height: 1.8;
+}
+
+.footer-col ul {
+    list-style: none;
+}
+
+.footer-col ul li a {
+    color: #fff;
+    text-decoration: none;
+    margin-bottom: 8px;
+    display: block;
+    transition: color 0.3s;
+}
+
+.footer-col ul li a:hover {
+    color: var(--cta-color);
+}
+
+.social-icons a {
+    color: #fff;
+    font-size: 1.5em;
+    margin-right: 15px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: var(--cta-color);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    font-size: 0.85em;
+}
+
+/* MEDIA QUERIES UNTUK RESPONSIVE */
+@media (max-width: 992px) {
+    .navbar nav {
+        display: none; 
+    }
+    .navbar {
+        justify-content: center;
+    }
+    .hero h1 {
+        font-size: 2.2em;
+    }
+    .card-container, .benefits-grid, .steps-container, .testimonial-container, .footer-content {
+        flex-direction: column;
+        align-items: center;
+    }
+    .service-card, .benefit-item, .testimonial-card, .footer-col {
+        flex: 0 0 90%;
+        max-width: 400px;
+    }
+    .step-item::after {
+        content: none; 
+    }
+}
+/* STYLE KHUSUS HALAMAN PLACEHOLDER (UNTUK MARKETPLACE, ETC.) */
+.placeholder-section {
+    padding: 150px 5%;
+    text-align: center;
+    min-height: 70vh;
+    background-color: var(--secondary-color); 
+}
+.placeholder-section h1 {
+    font-size: 2.5em; 
+    color: var(--primary-color);
+    margin-bottom: 15px;
+    font-weight: 700;
+}
+.placeholder-section p {
+    font-size: 1.1em;
+    color: var(--dark-gray);
+}
+
+/* STYLE FINAL UNTUK LIST JAMINAN MUTU (SUDAH DIJAMIN RAPI) */
+.guarantee-list {
+    list-style: none;
+    padding: 0;
+    max-width: 700px;
+    margin: 40px auto;
+    text-align: left; /* PENTING: Kembali rata kiri */
+}
+
+.guarantee-list li {
+    font-size: 1.15em;
+    color: var(--dark-gray);
+    margin-bottom: 25px; 
+    padding-left: 35px; 
+    position: relative;
+    line-height: 1.4;
+}
+
+/* MENAMBAHKAN ICON CENTANG (CHECKMARK) */
+.guarantee-list li::before {
+    content: '\f058'; /* Kode Font Awesome untuk ikon centang solid */
+    font-family: 'Font Awesome 5 Free';
+    font-weight: 900; 
+    color: var(--cta-color); 
+    position: absolute;
+    left: 0;
+    top: 0;
+    font-size: 1.4em;
+}
+
+/* MEMBUAT JUDUL POIN JADI BOLD */
+.guarantee-list .guarantee-title {
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-right: 5px;
+    display: inline-block;
+}
