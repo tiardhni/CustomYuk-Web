@@ -146,7 +146,7 @@ body {
     background-color: var(--light-gray); 
 }
 
-.services h2, .why-us h2, .how-it-works h2, .testimonials h2, .placeholder-section h1 {
+.services h2, .why-us h2, .how-it-works h2, .testimonials h2, .placeholder-section h1, .gallery-title {
     font-size: 2.2em;
     color: var(--primary-color);
     margin-bottom: 50px;
@@ -487,6 +487,104 @@ footer {
 .placeholder-section p {
     font-size: 1.1em;
     color: var(--dark-gray);
+}
+
+/* STYLE GALERI POLAROID */
+.polaroid-gallery-section {
+    padding: 80px 5%;
+    text-align: center;
+    background-color: var(--secondary-color);
+}
+
+.gallery-title {
+    font-size: 2.2em;
+    color: var(--primary-color);
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+.gallery-desc {
+    font-size: 1.1em;
+    color: var(--dark-gray);
+    margin-bottom: 40px;
+}
+
+.polaroid-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 kolom sama besar */
+    gap: 20px;
+    max-width: 1000px;
+    margin: 0 auto 50px;
+}
+
+.polaroid-item {
+    background-color: #fff;
+    padding: 10px 10px 20px; /* Padding untuk efek border putih polaroid */
+    border-radius: 5px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s;
+}
+
+.polaroid-item:hover {
+    transform: scale(1.05);
+}
+
+.polaroid-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 3px;
+    aspect-ratio: 1 / 1.1; /* Rasio mendekati foto polaroid */
+    object-fit: cover;
+}
+
+.price-info {
+    font-size: 1.8em;
+    color: var(--cta-color);
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+/* STYLE KHUSUS DAFTAR HARGA POLAROID (FINAL FIX) */
+.pricing-container {
+    max-width: 500px; /* Batasi lebar agar fokus di tengah */
+    margin: 40px auto; /* Rata tengah */
+    padding: 20px;
+    background-color: var(--light-gray); /* Background abu-abu muda */
+    border-radius: 10px;
+    text-align: center; /* Rata tengah untuk judul */
+}
+
+.price-info {
+    font-size: 1.6em; /* Sedikit dikecilkan agar tidak terlalu besar */
+    color: var(--cta-color);
+    font-weight: 700;
+    margin-bottom: 20px;
+    /* Ini menimpa style lama dan membuat judul H2 ini rapi */
+}
+
+.price-list {
+    list-style: none; /* PENTING: Menghilangkan bullet point */
+    padding: 0;
+    text-align: left;
+}
+
+.price-list li {
+    font-size: 1.1em;
+    color: var(--text-color);
+    padding: 8px 0;
+    border-bottom: 1px dashed rgba(0, 0, 0, 0.1); 
+    display: flex;
+    justify-content: space-between; /* PENTING: Membuat teks terpisah ke kiri dan kanan */
+    line-height: 1.4;
+}
+
+.price-list li:last-child {
+    border-bottom: none;
+}
+
+.price-size {
+    font-weight: 600;
+    color: var(--primary-color);
 }
 
 /* STYLE FINAL UNTUK LIST JAMINAN MUTU (SUDAH DIJAMIN RAPI) */
